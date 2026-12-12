@@ -90,3 +90,7 @@ The snippet above is intentionally copy-paste simple. Before you put it on a rea
 **Shipment Subscriber Fanout Fanout Logistics Typescript M: Scheduled / background work**
 - **Shipment Subscriber Fanout Fanout Logistics Typescript M:** Server-side jobs keep running and **consuming credit**. Monitor `GET /v1/account/usage` and set an auto-recharge threshold.
 - **Shipment Subscriber Fanout Fanout Logistics Typescript M:** Keep handlers idempotent and rely on the queue's ack/retry behavior so a redelivery does not double-process.
+
+## Further reading
+
+- [2026 Node.js Delayed Background Task Scheduling: Logistics Digest Delivery by Example](docs/2026-node-js-delayed-background-task-scheduling-l-1infd0.md)
